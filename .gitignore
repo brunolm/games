@@ -1,0 +1,22 @@
+# Rust/Cargo build output
+target/
+
+# Working clone of the Rust port, outside its submodule path (poe/poe2/PathOfBuilding-PoE2-Rust)
+/poe/PathOfBuilding-PoE2-Rust/
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+
+# Claude Code local files
+.claude/settings.local.json
+.claude/worktrees/
+
+# Misc
+.env
+*.log
