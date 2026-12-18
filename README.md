@@ -12,7 +12,7 @@ Links to the tools I use in several games, kept as [git submodules](https://git-
 | PoE 1 | [Awakened PoE Trade](https://github.com/SnosMe/awakened-poe-trade) | Price-checking / trade overlay | `poe/poe1/awakened-poe-trade` |
 | PoE 2 | [NeverSink-Filter-for-PoE2](https://github.com/NeverSinkDev/NeverSink-Filter-for-PoE2) | Loot filter | `poe/poe2/NeverSink-Filter-for-PoE2` |
 | PoE 2 | [Exiled Exchange 2](https://github.com/Kvan7/Exiled-Exchange-2) | Price-checking / trade overlay | `poe/poe2/Exiled-Exchange-2` |
-| PoE 2 | [PathOfBuilding-PoE2-Rust](https://github.com/brunolm/PathOfBuilding-PoE2-Rust) | My Rust port of Path of Building for PoE 2 | `poe/poe2/PathOfBuilding-PoE2-Rust` |
+| PoE 2 | [Path of Building (PoE2)](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2) | Build planner | `poe/poe2/PathOfBuilding-PoE2` |
 
 ## Usage
 
