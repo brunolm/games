@@ -13,6 +13,8 @@ Links to the tools I use in several games, kept as [git submodules](https://git-
 | PoE 2 | [NeverSink-Filter-for-PoE2](https://github.com/NeverSinkDev/NeverSink-Filter-for-PoE2) | Loot filter | `poe/poe2/NeverSink-Filter-for-PoE2` |
 | PoE 2 | [Exiled Exchange 2](https://github.com/Kvan7/Exiled-Exchange-2) | Price-checking / trade overlay | `poe/poe2/Exiled-Exchange-2` |
 | PoE 2 | [Path of Building (PoE2)](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2) | Build planner | `poe/poe2/PathOfBuilding-PoE2` |
+| PoE 2 | [RuneshapePriceChecker](https://github.com/Barragek0/RuneshapePriceChecker) | Expedition rune reward price overlay | `poe/poe2/RuneshapePriceChecker` |
+| PoE 2 | [poe2pricer](https://github.com/saxe78/poe2pricer) | Ritual, Expedition and stash price overlay | `poe/poe2/poe2pricer` |
 
 ## Usage
 

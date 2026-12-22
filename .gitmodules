@@ -18,3 +18,11 @@
 	path = poe/poe2/PathOfBuilding-PoE2
 	url = https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2.git
 	shallow = true
+[submodule "poe/poe2/RuneshapePriceChecker"]
+	path = poe/poe2/RuneshapePriceChecker
+	url = https://github.com/Barragek0/RuneshapePriceChecker.git
+	shallow = true
+[submodule "poe/poe2/poe2pricer"]
+	path = poe/poe2/poe2pricer
+	url = https://github.com/saxe78/poe2pricer.git
+	shallow = true
